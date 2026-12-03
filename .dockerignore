@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+backend/data
+docs
+preview
+screenshots
+tests
+*.sqlite
+*.log
+.env

@@ -1,0 +1,38 @@
+{
+  "name": "spm-saas-event-organiser",
+  "version": "1.0.0",
+  "description": "EventBook — Enterprise-grade Event Organiser SaaS with zero-dependency Node.js REST API, SQLite ledger, tiered ticketing, QR check-in desk, and payouts. Built by SPManchester Private Limited.",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "seed": "node backend/src/seed.js",
+    "test": "node tests/run-tests.js",
+    "check": "node --check backend/src/server.js && node --check backend/src/app.js && node --check backend/src/db.js && node --check backend/src/seed.js && node --check backend/src/seed-data.js && node --check web/app.js && node --check tests/run-tests.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/serviceprovidermanchester/spm-saas-event-organiser.git"
+  },
+  "homepage": "https://www.spmanchester.com",
+  "bugs": {
+    "email": "info@spmanchester.com",
+    "url": "https://github.com/serviceprovidermanchester/spm-saas-event-organiser/issues"
+  },
+  "keywords": [
+    "event-management",
+    "ticketing-system",
+    "saas",
+    "nodejs",
+    "sqlite",
+    "rest-api",
+    "zero-dependencies",
+    "check-in",
+    "box-office",
+    "spmanchester"
+  ],
+  "author": "Sayed Mudassar Akbar <info@spmanchester.com> (https://www.spmanchester.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

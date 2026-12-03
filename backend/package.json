@@ -1,0 +1,16 @@
+{
+  "name": "eventbook-organiser-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EventBook — Event Organiser SaaS backend built by SPManchester. Node.js built-in modules only (node:http, node:sqlite, node:crypto); zero runtime dependencies.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/db.js && node --check src/seed.js && node --check src/seed-data.js"
+  },
+  "engines": { "node": ">=22.5.0" },
+  "author": "Sayed Mudassar Akbar — SPManchester Private Limited (https://www.spmanchester.com)",
+  "license": "MIT"
+}
